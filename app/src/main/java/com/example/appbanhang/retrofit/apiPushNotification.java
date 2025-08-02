@@ -1,0 +1,19 @@
+package com.example.appbanhang.retrofit;
+
+import com.example.appbanhang.model.MessageData;
+import com.example.appbanhang.model.NotificationResponse;
+
+import io.reactivex.rxjava3.core.Observable;
+import retrofit2.http.Body;
+import retrofit2.http.Headers;
+import retrofit2.http.POST;
+
+public interface apiPushNotification {
+    @Headers({
+            "Content-Type:application/json",
+            //"Authorization: Bearer ya29.c.c0ASRK0GZ1hhQ6TW2pFI1cveoZ2wLqZl1vLQG525d6wEn6kJvEv4WCpfFd-gdIYyHj-zYjE9tDm8gG8jJAWdjjO33hPiujK5aOCp1G_3DaG6ukgpYfLA8FjiWO9isFEwKxMnrZOJApldSRlFug6RnZGk3J7NDj8qrt8dejHnEfjeHLetMgM5hoKswIE1EkWIpi8I88mB4gubFL8LMgUKJke_LHYpTQ7QjucjaYuDkVfkrMx_Fu075undD_uOfVdGjBRkImu_B_OA_T7e-y2y8bkDE_592_WCEzP1uqLfdJonog00_zgObBWbzjFEb5uOnwAjfpl-NpAFPGw4tJrAsQHOmPXcAp46l6oz8AHmlrQIp4jpvKO30NNyYML385P9c2lOWvjbgJlXv80pu6qf4k1iBUBB7IJjuqy6g7lShmrJr1RY3X22YWy9os1O9qcbubwQcUs938b91vZqQt8kxMafu6wYcUIQbI5puMk_YS88mWQ8zqXOQ5QYOaJg0umvS5ujasFr6lvjqdX2QqIz0eOn3Svn5wcWju_8UMJX5zdbrIiJmpiJo8yuRs48rSsiS0h3Jx36mRWXSfR4YmUBZyoe1bY83lWmV3xhcrk5e-dvU1pgnzo9YR4z-Qnn6x81d7Yp4Rnxm4tnSZfqv1pQVWdsi8F6Isc5Oiz2w-yku4oJOqt-1faXZ7naxSc-bg6w6pOiS8hwIQu8mXQ82jiSwqu-VoS1BzrhQ1lygx30getQ2Op8OYVwex3kaVyJu6F838IvWcWuruOQJ6yilhz3qSi5dlIRf4tzJQB-s-up3Rq4WOpvorIMX5-fYcgXVU-p_3zd7ibzxw_1nJwR7rBolShb9bYVftje6FQm4MXRn4zjvqx7WxY9wtaFhnu317lUlVB-Q3dFkd2kvaiVJ1bdfrpWdQW5wtyn4r9h5cRXnXY8mX2_uplmOmqV4iIe8b7I7pz1m4zstFM6IF-eeQpsJ7kydrzFQ13pfl7ete8_ShkjnwSvReayc1aMr"
+    })
+    @POST("projects/appbanhang-a5b4f/messages:send")
+    Observable<NotificationResponse> sendNotification(@Body MessageData data);
+
+}
